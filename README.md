@@ -9,6 +9,8 @@ I studied Economics and am completing an MSc in E-business at SGH Warsaw School 
 
 An empirical study of how attention, supply, utility and platform-rule changes are associated with digital-item prices. It covers **62 market series and six events**. The collected histories contain **139,464 price-and-volume records**; **10,396 daily price observations** fall within the selected estimation and event windows. The project includes data preparation, quality checks, statistical tests and an offline reproduction workflow.
 
+![Selected research findings](cs2-event-study/results/immediate_reactions.png)
+
 - [Study overview and selected findings](cs2-event-study/README.md)
 - [Research design and limitations](cs2-event-study/METHODOLOGY.md)
 - [Analysis code](cs2-event-study/src/chapter4_analysis.py)
