@@ -1,0 +1,57 @@
+event_id,event_name,role,window,n_items,mean_car_log,transformed_mean_log_car_pct,arithmetic_mean_individual_car_pct
+get_right,GeT_RiGhT – end of professional competition,treatment,anticipation,3,-0.1404998936658359,-13.107624267094703,-12.818960416443693
+get_right,GeT_RiGhT – end of professional competition,treatment,immediate,3,0.2965811299972394,34.525169583646615,35.59640856211552
+get_right,GeT_RiGhT – end of professional competition,treatment,main,3,0.1603086750532933,17.38731604344338,17.813736266742172
+get_right,GeT_RiGhT – end of professional competition,treatment,persistence,3,-0.442663212814502,-35.767650301335294,-35.32380932299018
+get_right,GeT_RiGhT – end of professional competition,control,anticipation,3,0.1276469563944227,13.615182074858614,13.849760173435392
+get_right,GeT_RiGhT – end of professional competition,control,immediate,3,-0.0386822286588647,-3.794362547767391,-3.619181761016005
+get_right,GeT_RiGhT – end of professional competition,control,main,3,0.0093931844211973,0.9437438832735212,0.9618871434365318
+get_right,GeT_RiGhT – end of professional competition,control,persistence,3,-0.3943721187883937,-32.58968368899934,-31.86133288858548
+s1mple,s1mple – PGL Major Stockholm victory and MVP,treatment,anticipation,5,0.1560349052342315,16.886700195430667,17.619713863686627
+s1mple,s1mple – PGL Major Stockholm victory and MVP,treatment,immediate,5,-0.0310655105918184,-3.058793576224624,-2.707586375893034
+s1mple,s1mple – PGL Major Stockholm victory and MVP,treatment,main,5,-0.283374525198318,-24.67623714470841,-24.18400997560065
+s1mple,s1mple – PGL Major Stockholm victory and MVP,treatment,persistence,5,-0.3043939618864129,-26.242976535557965,-25.828998347196176
+s1mple,s1mple – PGL Major Stockholm victory and MVP,control,anticipation,5,0.0781671555294506,8.13033894051442,9.35374791925804
+s1mple,s1mple – PGL Major Stockholm victory and MVP,control,immediate,5,-0.0579239767458724,-5.627831049644187,-5.357176950511971
+s1mple,s1mple – PGL Major Stockholm victory and MVP,control,main,5,-0.1145393522229221,-10.82231556735602,-10.448364378874968
+s1mple,s1mple – PGL Major Stockholm victory and MVP,control,persistence,5,-0.1371228896784397,-12.81369234246668,-11.12174458171756
+kennys,kennyS – retirement announcement,treatment,anticipation,4,-0.1265485563433676,-11.88686360122929,-11.145585769238522
+kennys,kennyS – retirement announcement,treatment,immediate,4,0.4661292104015516,59.381292325225466,60.491900993898824
+kennys,kennyS – retirement announcement,treatment,main,4,0.1148339005309382,12.168711046444832,12.422397503669714
+kennys,kennyS – retirement announcement,treatment,persistence,4,0.0254612953087036,2.5788202686371533,4.773123342234067
+kennys,kennyS – retirement announcement,control,anticipation,4,0.0478511331513024,4.901448022020259,6.42626595286469
+kennys,kennyS – retirement announcement,control,immediate,4,-0.0027837334363948,-0.2779862443243133,0.6317033557005471
+kennys,kennyS – retirement announcement,control,main,4,0.0062280042027797,0.6247438545729677,1.851032724203285
+kennys,kennyS – retirement announcement,control,persistence,4,0.1203135377953515,12.78504198821022,14.930360007682015
+gallery,Gallery Case – information on the end of availability,treatment,anticipation,9,0.0566348207166431,5.8269281805750435,6.269118693627807
+gallery,Gallery Case – information on the end of availability,treatment,immediate,9,0.4349289718817807,54.485332702961486,56.4155060199537
+gallery,Gallery Case – information on the end of availability,treatment,main,9,0.4018968063316795,49.465708556997605,52.83954927014391
+gallery,Gallery Case – information on the end of availability,treatment,persistence,9,0.6094682988052312,83.94530993125612,101.41785309922132
+gallery,Gallery Case – information on the end of availability,control,anticipation,9,0.1138792446544535,12.06167962450334,12.667169881671402
+gallery,Gallery Case – information on the end of availability,control,immediate,9,0.0699361969073427,7.24397540983075,7.773693782875136
+gallery,Gallery Case – information on the end of availability,control,main,9,0.0704198184882416,7.295853454420158,7.577353127566773
+gallery,Gallery Case – information on the end of availability,control,persistence,9,0.3360896518850177,39.94644838160177,44.3947720724453
+m4a1s,M4A1-S – magazine-capacity reduction,treatment,anticipation,3,-0.0601093411777396,-5.833843442958224,-5.833367415572643
+m4a1s,M4A1-S – magazine-capacity reduction,treatment,immediate,3,-0.133903045156949,-12.532513554340657,-12.422822509663057
+m4a1s,M4A1-S – magazine-capacity reduction,treatment,main,3,-0.2141587972130396,-19.27798094720785,-19.266866811306308
+m4a1s,M4A1-S – magazine-capacity reduction,treatment,persistence,3,-0.2436583232520047,-21.62446204916104,-21.56894037480812
+m4a1s,M4A1-S – magazine-capacity reduction,substitution,anticipation,3,-0.0730552434173647,-7.045052288237484,-6.9542587367845305
+m4a1s,M4A1-S – magazine-capacity reduction,substitution,immediate,3,0.3416532674253614,40.72722657748116,41.00803797439956
+m4a1s,M4A1-S – magazine-capacity reduction,substitution,main,3,0.1842940752867156,20.236935822453948,20.8978949224824
+m4a1s,M4A1-S – magazine-capacity reduction,substitution,persistence,3,0.0369317498701201,3.7622200571483098,4.123724942138719
+m4a1s,M4A1-S – magazine-capacity reduction,neutral_control,anticipation,3,-0.0773006305593124,-7.438845534187251,-7.354220172889259
+m4a1s,M4A1-S – magazine-capacity reduction,neutral_control,immediate,3,-0.0185547094889293,-1.8383630607181232,-1.8275761545041669
+m4a1s,M4A1-S – magazine-capacity reduction,neutral_control,main,3,-0.0698405982391572,-6.745754303116977,-6.725444601905605
+m4a1s,M4A1-S – magazine-capacity reduction,neutral_control,persistence,3,-0.1082324202384292,-10.25810061468787,-10.153437077764355
+tradeup,Trade Up Contract extension,covert_input,anticipation,6,0.0030064386537295,0.3010962522861105,0.3727581408956443
+tradeup,Trade Up Contract extension,covert_input,immediate,6,0.9001734081116658,146.00296632706323,358.8133597062612
+tradeup,Trade Up Contract extension,covert_input,main,6,1.022434039047913,177.99530499365838,490.7622260776948
+tradeup,Trade Up Contract extension,covert_input,persistence,6,1.2504686023101397,249.1978923513687,714.5666850562725
+tradeup,Trade Up Contract extension,gold_output,anticipation,6,0.0872462667096408,9.11653643368306,9.705798315423506
+tradeup,Trade Up Contract extension,gold_output,immediate,6,-0.5581152225020031,-42.77133189456701,-42.065073622524245
+tradeup,Trade Up Contract extension,gold_output,main,6,-0.5621467639927675,-43.00158719073747,-42.00776188484482
+tradeup,Trade Up Contract extension,gold_output,persistence,6,-0.4876238431467325,-38.59161785584016,-38.1714907361871
+tradeup,Trade Up Contract extension,classif_propagation,anticipation,3,0.0074645073587717,0.749243624236365,0.7742732202081745
+tradeup,Trade Up Contract extension,classif_propagation,immediate,3,0.3290945566189067,38.97092555836144,50.12177130711448
+tradeup,Trade Up Contract extension,classif_propagation,main,3,0.3180107720782627,37.43910661959496,43.11900955467927
+tradeup,Trade Up Contract extension,classif_propagation,persistence,3,0.4392646185431639,55.1565806153127,62.769715947724855

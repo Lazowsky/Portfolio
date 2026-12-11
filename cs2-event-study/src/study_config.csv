@@ -1,0 +1,67 @@
+event_id,event_name,event_date,event_category,expectation_structure,role,segment,match_id,item,thinly_traded,secondary_event_date,secondary_event_label
+get_right,GeT_RiGhT – end of professional competition,2021-01-16,attention,unexpected career-status event,treatment,regular autograph,london_2018,Sticker | GeT_RiGhT | London 2018,1,,
+get_right,GeT_RiGhT – end of professional competition,2021-01-16,attention,unexpected career-status event,control,regular autograph,london_2018,Sticker | dupreeh | London 2018,1,,
+get_right,GeT_RiGhT – end of professional competition,2021-01-16,attention,unexpected career-status event,treatment,regular autograph,katowice_2019,Sticker | GeT_RiGhT | Katowice 2019,1,,
+get_right,GeT_RiGhT – end of professional competition,2021-01-16,attention,unexpected career-status event,control,regular autograph,katowice_2019,Sticker | dupreeh | Katowice 2019,1,,
+get_right,GeT_RiGhT – end of professional competition,2021-01-16,attention,unexpected career-status event,treatment,regular autograph,berlin_2019,Sticker | GeT_RiGhT | Berlin 2019,1,,
+get_right,GeT_RiGhT – end of professional competition,2021-01-16,attention,unexpected career-status event,control,regular autograph,berlin_2019,Sticker | dupreeh | Berlin 2019,1,,
+s1mple,s1mple – PGL Major Stockholm victory and MVP,2021-11-07,attention,scheduled event with outcome revealed gradually,treatment,regular autograph,krakow_2017,Sticker | s1mple | Krakow 2017,1,,
+s1mple,s1mple – PGL Major Stockholm victory and MVP,2021-11-07,attention,scheduled event with outcome revealed gradually,control,regular autograph,krakow_2017,Sticker | device | Krakow 2017,1,,
+s1mple,s1mple – PGL Major Stockholm victory and MVP,2021-11-07,attention,scheduled event with outcome revealed gradually,treatment,regular autograph,boston_2018,Sticker | s1mple | Boston 2018,1,,
+s1mple,s1mple – PGL Major Stockholm victory and MVP,2021-11-07,attention,scheduled event with outcome revealed gradually,control,regular autograph,boston_2018,Sticker | device | Boston 2018,1,,
+s1mple,s1mple – PGL Major Stockholm victory and MVP,2021-11-07,attention,scheduled event with outcome revealed gradually,treatment,regular autograph,london_2018,Sticker | s1mple | London 2018,1,,
+s1mple,s1mple – PGL Major Stockholm victory and MVP,2021-11-07,attention,scheduled event with outcome revealed gradually,control,regular autograph,london_2018,Sticker | device | London 2018,1,,
+s1mple,s1mple – PGL Major Stockholm victory and MVP,2021-11-07,attention,scheduled event with outcome revealed gradually,treatment,regular autograph,katowice_2019,Sticker | s1mple | Katowice 2019,1,,
+s1mple,s1mple – PGL Major Stockholm victory and MVP,2021-11-07,attention,scheduled event with outcome revealed gradually,control,regular autograph,katowice_2019,Sticker | device | Katowice 2019,1,,
+s1mple,s1mple – PGL Major Stockholm victory and MVP,2021-11-07,attention,scheduled event with outcome revealed gradually,treatment,regular autograph,berlin_2019,Sticker | s1mple | Berlin 2019,1,,
+s1mple,s1mple – PGL Major Stockholm victory and MVP,2021-11-07,attention,scheduled event with outcome revealed gradually,control,regular autograph,berlin_2019,Sticker | device | Berlin 2019,1,,
+kennys,kennyS – retirement announcement,2023-05-20,attention,unexpected career-status event,treatment,regular autograph,boston_2018,Sticker | kennyS | Boston 2018,1,,
+kennys,kennyS – retirement announcement,2023-05-20,attention,unexpected career-status event,control,regular autograph,boston_2018,Sticker | device | Boston 2018,1,,
+kennys,kennyS – retirement announcement,2023-05-20,attention,unexpected career-status event,treatment,regular autograph,london_2018,Sticker | kennyS | London 2018,1,,
+kennys,kennyS – retirement announcement,2023-05-20,attention,unexpected career-status event,control,regular autograph,london_2018,Sticker | device | London 2018,1,,
+kennys,kennyS – retirement announcement,2023-05-20,attention,unexpected career-status event,treatment,regular autograph,katowice_2019,Sticker | kennyS | Katowice 2019,1,,
+kennys,kennyS – retirement announcement,2023-05-20,attention,unexpected career-status event,control,regular autograph,katowice_2019,Sticker | device | Katowice 2019,1,,
+kennys,kennyS – retirement announcement,2023-05-20,attention,unexpected career-status event,treatment,regular autograph,berlin_2019,Sticker | kennyS | Berlin 2019,1,,
+kennys,kennyS – retirement announcement,2023-05-20,attention,unexpected career-status event,control,regular autograph,berlin_2019,Sticker | device | Berlin 2019,1,,
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,treatment,case,case,Gallery Case,0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,control,case,case,Fever Case,0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,treatment,Covert,covert_fn,M4A1-S | Vaporwave (Factory New),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,control,Covert,covert_fn,AWP | Printstream (Factory New),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,treatment,Covert,covert_ft,M4A1-S | Vaporwave (Field-Tested),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,control,Covert,covert_ft,AWP | Printstream (Field-Tested),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,treatment,Classified,class_fn,AK-47 | The Outsiders (Factory New),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,control,Classified,class_fn,AK-47 | Searing Rage (Factory New),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,treatment,Classified,class_ft,AK-47 | The Outsiders (Field-Tested),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,control,Classified,class_ft,AK-47 | Searing Rage (Field-Tested),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,treatment,Restricted,restricted_fn,P90 | Randy Rush (Factory New),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,control,Restricted,restricted_fn,P90 | Wave Breaker (Factory New),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,treatment,Restricted,restricted_ft,P90 | Randy Rush (Field-Tested),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,control,Restricted,restricted_ft,P90 | Wave Breaker (Field-Tested),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,treatment,Mil-Spec,milspec_fn,USP-S | 27 (Factory New),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,control,Mil-Spec,milspec_fn,USP-S | PC-GRN (Factory New),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,treatment,Mil-Spec,milspec_ft,USP-S | 27 (Field-Tested),0,2025-10-01,actual Armory removal
+gallery,Gallery Case – information on the end of availability,2025-09-10,supply,announcement preceding removal on 01.10.2025,control,Mil-Spec,milspec_ft,USP-S | PC-GRN (Field-Tested),0,2025-10-01,actual Armory removal
+m4a1s,M4A1-S – magazine-capacity reduction,2022-06-15,utility,unexpected update,treatment,lower,low,M4A1-S | Basilisk (Field-Tested),0,,
+m4a1s,M4A1-S – magazine-capacity reduction,2022-06-15,utility,unexpected update,substitution,lower,low,M4A4 | Desolate Space (Field-Tested),0,,
+m4a1s,M4A1-S – magazine-capacity reduction,2022-06-15,utility,unexpected update,neutral_control,lower,low,Desert Eagle | Mecha Industries (Field-Tested),0,,
+m4a1s,M4A1-S – magazine-capacity reduction,2022-06-15,utility,unexpected update,treatment,middle,mid,M4A1-S | Decimator (Field-Tested),0,,
+m4a1s,M4A1-S – magazine-capacity reduction,2022-06-15,utility,unexpected update,substitution,middle,mid,M4A4 | The Emperor (Field-Tested),0,,
+m4a1s,M4A1-S – magazine-capacity reduction,2022-06-15,utility,unexpected update,neutral_control,middle,mid,AK-47 | Redline (Field-Tested),0,,
+m4a1s,M4A1-S – magazine-capacity reduction,2022-06-15,utility,unexpected update,treatment,higher,high,M4A1-S | Printstream (Field-Tested),0,,
+m4a1s,M4A1-S – magazine-capacity reduction,2022-06-15,utility,unexpected update,substitution,higher,high,M4A4 | Asiimov (Field-Tested),0,,
+m4a1s,M4A1-S – magazine-capacity reduction,2022-06-15,utility,unexpected update,neutral_control,higher,high,AWP | Asiimov (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,covert_input,low,covert_low_1,MP9 | Starlight Protector (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,covert_input,low,covert_low_2,AK-47 | Head Shot (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,covert_input,medium,covert_medium_1,M4A4 | Temukau (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,covert_input,medium,covert_medium_2,AWP | Neo-Noir (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,covert_input,high,covert_high_1,Desert Eagle | Printstream (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,covert_input,high,covert_high_2,AK-47 | Inheritance (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,gold_output,low,gold_low_1,★ Navaja Knife | Safari Mesh (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,gold_output,low,gold_low_2,★ Driver Gloves | Racing Green (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,gold_output,medium,gold_medium_1,★ Kukri Knife | Urban Masked (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,gold_output,medium,gold_medium_2,★ Broken Fang Gloves | Jade (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,gold_output,high,gold_high_1,★ Talon Knife | Tiger Tooth (Factory New),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,gold_output,high,gold_high_2,★ Driver Gloves | Snow Leopard (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,classif_propagation,low,class_low,AWP | Duality (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,classif_propagation,medium,class_medium,Glock-18 | Vogue (Field-Tested),0,,
+tradeup,Trade Up Contract extension,2025-10-22,platform_mechanism,unexpected update,classif_propagation,high,class_high,M4A1-S | Black Lotus (Field-Tested),0,,

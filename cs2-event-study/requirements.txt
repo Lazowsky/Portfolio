@@ -1,0 +1,7 @@
+pandas>=2.2,<3
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+scipy>=1.12,<2
+requests>=2.31,<3
+playwright>=1.45,<2
+openpyxl>=3.1,<4
